@@ -16,29 +16,6 @@
 
 <br>
 
-## Capaian bersama
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>14</h2>bahasa daerah<br><sub>29 dialek</sub></td>
-    <td align="center" width="25%"><h2>67.275</h2>rekaman suara<br><sub>102 jam, sudah diverifikasi</sub></td>
-    <td align="center" width="25%"><h2>10.128</h2>tulisan dan terjemahan<br><sub>sudah diverifikasi</sub></td>
-    <td align="center" width="25%"><h2>1.647</h2>kontributor<br><sub>penutur bahasa daerah</sub></td>
-  </tr>
-</table>
-<p align="center"><sub>Data per 25 Desember 2026</sub></p>
-
-## Cara kerjanya
-
-<table>
-  <tr>
-    <td width="25%" valign="top"><b>1. Rekam</b><br>Kontributor membaca kalimat dalam bahasa daerahnya dengan suara sendiri.</td>
-    <td width="25%" valign="top"><b>2. Tulis</b><br>Menerjemahkan, memperbaiki ejaan, dan menuliskan ucapan.</td>
-    <td width="25%" valign="top"><b>3. Verifikasi</b><br>Setiap kiriman diperiksa AI dan kurator penutur asli.</td>
-    <td width="25%" valign="top"><b>4. Biekoin</b><br>Kiriman yang diterima menjadi biekoin yang bisa ditarik ke rekening atau e-wallet.</td>
-  </tr>
-</table>
-
 ## Bahasa daerah di Aceh
 
 Dari bahasa dengan jutaan penutur sampai bahasa yang penuturnya tinggal sedikit. Semuanya kita jaga bersama.
