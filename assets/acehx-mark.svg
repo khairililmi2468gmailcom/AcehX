@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="AcehX">
+  <rect width="48" height="48" rx="5" fill="#0B0B0B"/>
+  <!-- an A whose crossbar is three green sound bars: a voice held inside the letter -->
+  <path d="M9.5 39 L20.4 9 H27.6 L38.5 39 H32.6 L24 14.8 L15.4 39 Z" fill="#FFFFFF"/>
+  <path d="M21.3 27.5v4.5M24 21.5v12.5M26.7 27.5v4.5" stroke="#76B900" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
